@@ -1,1 +1,36 @@
+## 📊 Workbook: Entra ID – Successful Logins
 
+**📄 JSON Code:**
+
+```json
+{
+  "type": 3,
+  "content": {
+    "version": "KqlItem/1.0",
+    "query": "SigninLogs\n| where Identity == \"Josh Madakor\"\n| where TimeGenerated >= datetime(2025-07-01) and TimeGenerated < datetime(2025-08-30)\n| where ResultType == 0\n| summarize LoginCount = count() by \n    Identity, \n    Latitude = tostring(LocationDetails[\"geoCoordinates\"][\"latitude\"]), \n    Longitude = tostring(LocationDetails[\"geoCoordinates\"][\"longitude\"]), \n    City = tostring(LocationDetails[\"city\"]), \n    Country = tostring(LocationDetails[\"countryOrRegion\"])\n| project \n    Identity, \n    Latitude, \n    Longitude, \n    City, \n    Country, \n    LoginCount, \n    friendly_label = strcat(Identity, \" - \", City, \", \", Country)",
+    "size": 3,
+    "timeContext": {
+      "durationMs": 5184000000
+    },
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "map",
+    "mapSettings": {
+      "locInfo": "LatLong",
+      "latitude": "Latitude",
+      "longitude": "Longitude",
+      "sizeSettings": "LoginCount",
+      "sizeAggregation": "Sum",
+      "labelSettings": "friendly_label",
+      "legendMetric": "LoginCount",
+      "legendAggregation": "Sum",
+      "itemColorSettings": {
+        "nodeColorField": "LoginCount",
+        "colorAggregation": "Sum",
+        "type": "heatmap",
+        "heatmapPalette": "greenRed"
+      }
+    }
+  },
+  "name": "Entra ID – Successful Logins"
+}
