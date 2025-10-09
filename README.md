@@ -87,7 +87,7 @@ Tracks unauthorized or unexpected resource provisioning, which could be signs of
 
 **Screenshot:**  
 
-<img width="1905" height="802" alt="Screenshot 2025-10-09 200939" src="https://github.com/user-attachments/assets/5775cb0a-ae19-4872-9631-bb7ecf36c2a6" />
+<img width="1905" height="802" alt="Screenshot 2025-10-09 200939" src="https://github.com/user-attachments/assets/e00c111a-35be-4274-b85d-97240312a8c6" />
 
 ---
 
@@ -104,7 +104,8 @@ Brute-force attacks on VMs are common in both internal and external threat scena
 
 **Screenshot:**  
 
-<img width="1896" height="821" alt="Screenshot 2025-10-09 194744" src="https://github.com/user-attachments/assets/8a3ce6e0-5a0a-4dd1-a076-9c52f8cb4485" />
+<img width="1896" height="821" alt="Screenshot 2025-10-09 194744" src="https://github.com/user-attachments/assets/7129e5f7-aff7-4281-8d48-1c3f7e9f7d48" />
+
 
 ---
 
@@ -121,7 +122,8 @@ Detects real-time malicious connection attempts, possibly probing your environme
 
 **Screenshot:**  
 
-<img width="1913" height="813" alt="Screenshot 2025-10-09 201142" src="https://github.com/user-attachments/assets/86515456-d19d-41b8-9cff-4dddc11bb718" />
+<img width="1913" height="813" alt="Screenshot 2025-10-09 201142" src="https://github.com/user-attachments/assets/ec9acea7-c946-4288-b242-25fa074159d8" />
+
 
 ---
 
