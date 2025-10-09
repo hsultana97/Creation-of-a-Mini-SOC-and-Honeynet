@@ -3,116 +3,141 @@
 A cybersecurity project using Microsoft Sentinel workbooks to monitor simulated threat activity in a cloud-based Cyber Range environment.
 
 📚 Table of Contents
-Project Overview
-Included Workbooks
-1. Entra ID – Successful Logins
-2. Entra ID – Failed Logins
-3. Azure Resource Creation
-4. VM Authentication Failures
-5. Malicious Traffic Entering the Network
-How to Use These Workbooks
-Folder Structure
-About the Project
-Author
-License
-##📘 Project Overview
 
-This project was developed as part of a cybersecurity lab focused on creating a Mini Security Operations Center (SOC) and honeynet simulation using Microsoft Sentinel. It aims to support both learning and real-time detection of simulated threats in a cloud-based environment.
+📘 Project Overview
 
-By using interactive workbooks and log analytics, this project helps learners and professionals:
+📊 Included Workbooks
 
-Gain practical experience with Microsoft Sentinel and Azure Log Analytics
+Entra ID – Successful Logins
 
-Detect and analyze simulated cybersecurity events
+Entra ID – Failed Logins
 
-Visualize key activity patterns such as:
+Azure Resource Creation
 
-Successful and failed login attempts
+VM Authentication Failures
+
+Malicious Traffic Entering the Network
+
+🚀 How to Use These Workbooks
+
+📁 Folder Structure
+
+✅ Final Thoughts
+
+👩‍💻 Author
+
+📝 License
+
+📘 Project Overview
+
+This project was developed as part of a cybersecurity lab focused on building a Mini Security Operations Center (SOC) and honeynet simulation using Microsoft Sentinel. It supports both hands-on learning and real-time detection of simulated threats in a secure, cloud-based environment.
+
+By leveraging custom-built Sentinel workbooks and Azure Log Analytics, this project enables learners and professionals to:
+
+Gain real-world experience with Microsoft Sentinel and KQL (Kusto Query Language)
+
+Detect and analyze common cybersecurity events
+
+Visualize important activity patterns such as:
+
+Successful and failed logins
 
 Unauthorized resource creation
 
-Malicious traffic entering the network
+Malicious traffic attempting to access the network
 
-Understand cloud security monitoring in a visual and hands-on way
-
-The workbooks are designed to simulate real-world SOC workflows, making this project ideal for training, portfolio building, or security research.
+The goal is to simulate real-world SOC workflows in a safe learning space, making this project ideal for training, portfolio building, or cybersecurity research.
 
 📊 Included Workbooks
 1. Entra ID – Successful Logins
-What it shows:
-Displays successful user login activity across regions.
 
-Why it's useful:
-Helps identify normal vs suspicious login patterns based on user and location.
+What it shows:
+Displays successful user login activity by region, user identity, and login count.
+
+Why it’s useful:
+Helps verify expected login patterns and detect unusual or suspicious access attempts.
 
 Data Source:
 SigninLogs
 
 Screenshot:
 
-Screenshot 2025-10-09 193800
+
 2. Entra ID – Failed Logins
-What it shows:
-Highlights failed login attempts by real users (not service accounts).
 
-Why it's useful:
-Can help detect brute-force attacks, credential stuffing, or insider threat attempts.
+What it shows:
+Highlights failed login attempts by real users (excluding service accounts).
+
+Why it’s useful:
+Useful for identifying brute-force attacks, password spray attempts, or potential insider threats.
 
 Data Source:
 SigninLogs
 
 Screenshot:
 
-Screenshot 2025-10-09 194547
-3. Azure Resource Creation
-What it shows:
-Displays who created cloud resources, from where, and how often.
 
-Why it's useful:
-Tracks unauthorized or unexpected resource provisioning, which could be signs of lateral movement or misconfigurations.
+3. Azure Resource Creation
+
+What it shows:
+Displays Azure resource creation activities by user, IP address, and location.
+
+Why it’s useful:
+Can help detect unauthorized or unexpected provisioning of resources—often an indicator of lateral movement or misconfigurations.
 
 Data Source:
 AzureActivity
 
 Screenshot:
 
-Screenshot 2025-10-09 200939
-4. VM Authentication Failures
-What it shows:
-Shows failed login attempts to virtual machines (Windows/Linux).
 
-Why it's useful:
-Brute-force attacks on VMs are common in both internal and external threat scenarios.
+4. VM Authentication Failures
+
+What it shows:
+Tracks failed login attempts to virtual machines.
+
+Why it’s useful:
+VMs are often targeted by attackers. This workbook helps spot brute-force or unauthorized login attempts.
 
 Data Source:
 DeviceLogonEvents
 
 Screenshot:
 
-Screenshot 2025-10-09 194744
-5. Malicious Traffic Entering the Network
-What it shows:
-Maps known malicious inbound traffic (based on NSG flow data) to their origin.
 
-Why it's useful:
-Detects real-time malicious connection attempts, possibly probing your environment.
+5. Malicious Traffic Entering the Network
+
+What it shows:
+Visualizes inbound network traffic flagged as malicious based on flow logs.
+
+Why it’s useful:
+Allows quick detection of where malicious activity originates from and which assets are being targeted.
 
 Data Source:
 AzureNetworkAnalytics_CL
 
 Screenshot:
 
-Screenshot 2025-10-09 201142
-🚀 How to Use These Workbooks
-Open Microsoft Sentinel in the Azure Portal.
-Navigate to Workbooks → click + New.
-Click the "Advanced Editor (</>)" button.
-Copy and paste the contents of any JSON file from this repo (Workbooks/ folder).
-Click Apply and then Save As to save it to your workspace.
-✅ Note: Some workbooks require:
 
-The geoip watchlist (for mapping IP addresses to locations)
-Log sources like SigninLogs, DeviceLogonEvents, AzureActivity, and AzureNetworkAnalytics_CL
+🚀 How to Use These Workbooks
+
+Open Microsoft Sentinel in the Azure Portal
+.
+
+Navigate to Workbooks → Click + New.
+
+Click on “Advanced Editor (</>)”.
+
+Copy and paste the contents of any JSON file from the Workbooks/ folder.
+
+Click Apply, then Save As to save it to your Sentinel workspace.
+
+⚠️ Note: Some workbooks require:
+
+A pre-configured geoip watchlist for IP-to-location mapping
+
+Log sources enabled: SigninLogs, DeviceLogonEvents, AzureActivity, and AzureNetworkAnalytics_CL
+
 📁 Folder Structure
 sentinel-mini-soc/
 ├── Workbooks/                  # JSON files for each workbook
@@ -125,18 +150,30 @@ sentinel-mini-soc/
 ├── Images/                     # Screenshots used in the README
 │   ├── entra-auth-success-light.png
 │   ├── entra-auth-failures-light.png
-│   └── ... (other screenshots)
+│   ├── azure-resource-creation.png
+│   ├── vm-auth-failures.png
+│   └── malicious-traffic.png
 │
 └── README.md                   # This file
 
 ✅ Final Thoughts
 
-This mini-SOC project demonstrates how Microsoft Sentinel can be used to simulate real-world cyber threat detection and response in a cloud environment. With custom workbooks, mapped visualizations, and real telemetry data, it provides a strong foundation for learning, training, or showcasing cloud security skills.
+This Mini SOC project demonstrates how Microsoft Sentinel can be effectively used to simulate real-world security operations. By visualizing key activity data through interactive workbooks, it offers a powerful way to learn threat detection, log analysis, and incident monitoring in cloud environments.
 
-Whether you're a student, cybersecurity enthusiast, or cloud professional, this project can serve as a valuable tool in understanding modern SOC workflows and threat detection strategies.
+Whether you're a student, cybersecurity enthusiast, or cloud security professional, this project can be a valuable resource for learning modern SOC workflows and strengthening your defensive skills.
 
 👩‍💻 Author
 
 Habiba Sultana
-GitHub: hsultana97
+GitHub: @hsultana97
 Email: hsultana97@yahoo.com
+
+📝 License
+
+This project is open-source and available for use under the MIT License
+.
+Feel free to fork, modify, and build upon it for your learning or professional development.
+
+
+
+
