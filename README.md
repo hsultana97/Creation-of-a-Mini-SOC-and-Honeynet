@@ -1,4 +1,5 @@
 🛡️ Creation of a Mini SOC and Honeynet
+
 A cybersecurity project using Microsoft Sentinel workbooks to monitor simulated threat activity in a cloud-based Cyber Range environment.
 
 📚 Table of Contents
