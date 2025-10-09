@@ -52,7 +52,8 @@ Helps identify normal vs suspicious login patterns based on user and location.
 
 **Screenshot:**  
 
-<img width="1920" height="1008" alt="Screenshot 2025-10-09 193800" src="https://github.com/user-attachments/assets/7ff86039-461e-4e00-bedf-1cb812053b7e" />
+<img width="1902" height="813" alt="Screenshot 2025-10-09 223822" src="https://github.com/user-attachments/assets/0ce46d7a-78f8-4422-a9ef-5210fb143566" />
+
 
 ---
 
